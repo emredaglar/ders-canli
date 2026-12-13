@@ -1,0 +1,15 @@
+{
+  "name": "ders-canli",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.cjs",
+    "test": "node test.cjs"
+  },
+  "optionalDependencies": {
+    "microsoft-cognitiveservices-speech-sdk": "1.44.1"
+  }
+}

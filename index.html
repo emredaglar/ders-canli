@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DersCanlı · Akıllı tahta</title>
+<link rel="stylesheet" href="board.css">
+</head>
+<body style="margin:0;background:#f5f8fb">
+<div id="dc" lang="tr">
+<div class="row"><div class="brand"><em>∿</em><span>Ders<b>Canlı</b></span></div><div class="space"></div><span class="status" id="mode">3. sınıf</span>
+<div class="row" id="viewTools" hidden><button id="small">Küçük pencere</button><button id="full">Tam ekran</button></div></div>
+<div class="board" id="board"><div id="picture"></div><div class="caption" aria-live="polite"><div id="subject" class="topic"></div><div id="title" class="title"></div></div></div>
+<div class="row"><button class="primary" hidden id="mic">Derse başla</button><button id="play">Örnek dersi oynat</button><button id="freeze">Dondur</button><button id="back">Geri al</button><button id="clear">Temizle</button></div>
+<div id="speech" class="speech" role="status"></div><div id="notice" class="hint" role="status"></div>
+<details id="options" open><summary>Örnekler ve yazılı anlatım</summary>
+<div class="row line"><select id="lesson" aria-label="Örnek ders"></select><select id="step" aria-label="Örnek cümle" style="flex:2 1 240px"></select><button id="try">Cümleyi dene</button></div>
+<form class="row line" id="form"><input id="sentence" maxlength="400" autocomplete="off" aria-label="Öğretmenin cümlesi" placeholder="Bir cümle yazın…" required><button class="primary" type="submit">Göster</button></form></details>
+<div id="extras"></div></div>
+<script src="engine.js"></script>
+<script src="scenes.js"></script>
+<script src="platform.js"></script>
+<script src="board.js"></script>
+</body></html>
